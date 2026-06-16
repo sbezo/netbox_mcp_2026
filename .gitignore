@@ -1,0 +1,6 @@
+.netbox_env
+.openwebui_secret
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
